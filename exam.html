@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sayt - Ro'yxatlar, Forma va Jadval</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(to right, #74ebd5, #ACB6E5);
+        }
+        
+        h2 {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        /* Flex listalar */
+        
+        .lists {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 30px;
+        }
+        
+        .list-box {
+            background: #ffffffcc;
+            padding: 15px;
+            border-radius: 10px;
+            width: 40%;
+        }
+        /* Forma */
+        
+        form {
+            background: #ffffffcc;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+        
+        form label {
+            display: block;
+            margin: 8px 0 4px;
+        }
+        
+        form input,
+        form textarea,
+        form select {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 12px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        
+        form button {
+            padding: 10px 20px;
+            background: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        /* Jadval */
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #ffffffcc;
+        }
+        
+        table,
+        th,
+        td {
+            border: 1px solid #333;
+        }
+        
+        th,
+        td {
+            padding: 10px;
+            text-align: center;
+        }
+        
+        th {
+            background: #4CAF50;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Ro'yxatlar</h2>
+    <div class="lists">
+        <div class="list-box">
+            <h3>Kundalik ishlar (Tartibli)</h3>
+            <ol>
+                <li>Uyg'onish</li>
+                <li>Nonushta qilish</li>
+                <li>Dars tayyorlash</li>
+                <li>Sport bilan shug'ullanish</li>
+                <li>Kitob o‘qish</li>
+                <li>Uyqu</li>
+            </ol>
+        </div>
+        <div class="list-box">
+            <h3>Sevimli ovqatlar (Tartibsiz)</h3>
+            <ul>
+                <li>Palov</li>
+                <li>Shashlik</li>
+                <li>Lag‘mon</li>
+                <li>Manti</li>
+                <li>Sho‘rva</li>
+            </ul>
+        </div>
+    </div>
+
+    <h2>Ma'lumotlar Formasi</h2>
+    <form>
+        <label for="name">Ism va familiya:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email manzil:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Telefon raqam:</label>
+        <input type="tel" id="phone" name="phone">
+
+        <label for="password">Parol:</label>
+        <input type="password" id="password" name="password" required>
+
+        <label for="gender">Jinsingiz:</label>
+        <select id="gender" name="gender">
+      <option value="male">Erkak</option>
+      <option value="female">Ayol</option>
+    </select>
+
+        <label for="message">Qo‘shimcha izoh:</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+
+        <button type="submit">Yuborish</button>
+    </form>
+
+    <h2>Eng yaqin insonlar</h2>
+    <table>
+        <tr>
+            <th>Ism</th>
+            <th>Yoshi</th>
+            <th>Aloqa</th>
+        </tr>
+        <tr>
+            <td>Shohida</td>
+            <td>19</td>
+            <td>Do‘st</td>
+        </tr>
+        <tr>
+            <td>Aziz</td>
+            <td>20</td>
+            <td>Sinfdoshi</td>
+        </tr>
+        <tr>
+            <td>Dilnoza</td>
+            <td>18</td>
+            <td>Qo‘shni</td>
+        </tr>
+    </table>
+
+</body>
+
+</html>
